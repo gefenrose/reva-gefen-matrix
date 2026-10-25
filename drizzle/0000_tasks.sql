@@ -1,0 +1,2 @@
+CREATE TABLE tasks (id TEXT PRIMARY KEY NOT NULL, owner TEXT NOT NULL, data TEXT NOT NULL);
+CREATE INDEX tasks_owner ON tasks(owner);
